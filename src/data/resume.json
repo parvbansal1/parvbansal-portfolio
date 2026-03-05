@@ -1,0 +1,116 @@
+{
+  "basics": {
+    "name": "Parv Bansal",
+    "title": "CS Undergrad @ Chandigarh University | Frontend Developer",
+    "summary": "Computer Science student passionate about building real-world software and solving complex problems. Experienced with React, Java, and Spring Boot through hands-on projects and practical learning. Solved 500+ problems on LeetCode and Codeforces while continuously improving problem-solving and system design skills.",
+    "location": "Rohtak, Haryana, India",
+    "email": "parv10g21@gmail.com",
+    "phone": "+91-8708290309",
+    "links": [
+      { "name": "LinkedIn", "url": "https://www.linkedin.com/in/parvbansal11" },
+      { "name": "GitHub", "url": "https://github.com/parvbansal1" },
+      { "name": "Portfolio", "url": "https://parvbansal-portfolio.netlify.app" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "30Days Technologies Pvt. Ltd.",
+      "role": "Web Development Intern",
+      "dates": "May 2025 - July 2025",
+      "location": "Bahadurgarh, Haryana, India",
+      "bullets": [
+        "Led development of EZFIT, a fitness tracking web app built with React.js, Firebase, and Auth0, designed for 1K+ users",
+        "Built 20+ reusable UI components with Figma-to-code workflows",
+        "Integrated secure authentication (Google & Email) using Auth0",
+        "Developed real-time goal dashboards (steps, calories, hydration)",
+        "Delivered offline-first, 100% responsive experience across devices",
+        "Achieved <300ms load times and 99% uptime via Firebase Hosting",
+        "Contributed to 5+ client websites by enhancing responsive UI, optimizing layouts, and improving performance, increasing average session duration by 30%",
+        "Developed secure login and dashboard modules with authentication, analytics, and personalized tracking features, reducing user complaints by 40%",
+        "Collaborated in a 4-member team using Git and project tracking tools to deliver 3 client projects on schedule with high code quality"
+      ],
+      "metrics": ["<300ms load times", "99% uptime", "+30% session duration", "-40% user complaints"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "EZFIT – Health & Fitness Platform",
+      "stack": ["React.js", "Firebase", "Auth0"],
+      "bullets": [
+        "Built a React.js web platform used by 500+ users for personalized fitness plans",
+        "Optimized performance to achieve sub-2s load time",
+        "Designed a central dashboard enabling users to track workouts, diet progress, and daily metrics"
+      ],
+      "link": "https://healthfitnessbyparv.netlify.app"
+    },
+    {
+      "title": "PeopleCore – Workforce Management Backend",
+      "stack": ["Spring Boot", "MySQL", "Hibernate"],
+      "bullets": [
+        "Developed a Spring Boot backend with 15+ REST APIs for employee records, roles, and onboarding workflows",
+        "Structured the application using controller–service–repository layers with Hibernate for seamless database operations"
+      ]
+    },
+    {
+      "title": "TransactX – Core Banking Engine",
+      "stack": ["Java", "OOP"],
+      "bullets": [
+        "Created a Java-based simulation managing 100+ bank accounts with secure login, deposits, withdrawals, and transaction logs",
+        "Leveraged OOP principles and file persistence to replicate core banking workflows with reliable data processing"
+      ]
+    }
+  ],
+  "skills": [
+    { "category": "Programming Languages", "items": ["Java", "Python", "C++", "JavaScript", "SQL", "HTML5", "CSS3"] },
+    { "category": "Frameworks & Technologies", "items": ["Spring", "Spring Boot", "React.js", "Tailwind CSS", "REST APIs", "JDBC", "WordPress", "Firebase", "JSX"] },
+    { "category": "Developer Tools", "items": ["Git", "GitHub", "VS Code", "IntelliJ IDEA", "Postman"] },
+    { "category": "Databases", "items": ["MySQL", "MongoDB (Learning)"] },
+    { "category": "Core Competencies", "items": ["Backend Development", "API Development", "Database Connectivity", "Problem Solving", "Debugging"] }
+  ],
+  "education": [
+    {
+      "institution": "Chandigarh University",
+      "degree": "Bachelor of Engineering - BE, Computer Science and Engineering",
+      "dates": "July 2023 - Present",
+      "location": "Mohali, Punjab (India)",
+      "details": "CGPA: 8.38"
+    },
+    {
+      "institution": "Gurukul Kurukshetra",
+      "degree": "Senior Secondary (XII), CBSE",
+      "dates": "April 2021 - July 2023",
+      "location": "Kurukshetra, Haryana",
+      "details": "93.00%"
+    },
+    {
+      "institution": "DAV Public School",
+      "degree": "Secondary School (X), CBSE",
+      "dates": "June 2020 - July 2021",
+      "location": "Rohtak, Haryana",
+      "details": "91.00%"
+    }
+  ],
+  "achievements":  [
+    {
+      "title": "LeetCode",
+      "description": "Solved 500+ problems across data structures and algorithms.",
+      "link": "https://leetcode.com/parvbansal"
+    },
+    {
+      "title": "Codeforces",
+      "description": "Active competitive programmer with strong problem solving skills.",
+      "link": "https://codeforces.com/profile/Parv_bansal"
+    },
+    {
+      "title": "NPTEL Cloud Computing",
+      "description": "Completed NPTEL certification in Cloud Computing."
+    }
+  ],
+  "certifications": [
+    "Introduction to the Internet of Things and Embedded Systems",
+    "Build a computer vision app with Azure Cognitive Services",
+    "Business: Leadership and Management – Team Skills"
+  ],
+  "languages": ["Hindi (Professional Working)", "English (Professional Working)"],
+  "extra": []
+}
